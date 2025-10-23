@@ -117,14 +117,12 @@
       </ul>
 
       <h3>What to Wear:</h3>
-      <p>You: comfy outfit (t-shirt or polo + shorts/pants)</p>
-      <p>Her: simple but cute outfit — okay ra chill fit</p>
+      <p>Me: comfy outfit (t-shirt or polo + shorts/pants)</p>
+      <p>Her: Anything na comfy ka lovey</p>
 
       <h3>Reminders:</h3>
       <ul>
-        <li>Bring mat or banig kung mag-picnic style mo</li>
-        <li>Don’t forget water, tissues, and flashlight</li>
-        <li>Take pictures and enjoy the peaceful night</li>
+        <li>Take pictures and enjoy lang lovey🥰❤️</li>
       </ul>
     </div>
 
